@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    width: 960px;
+    margin: 0 auto;
+}
+
+header img {
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: Roboto, sans-serif;
+    font-size: 24px;
+    color: black;
+    font-weight: 400;
+}
+
+.scheduleLine {
+    width: 100%;
+    height: 5px;
+    background-color: black;
+}
+
+.classesLine {
+    width: 100%;
+    height: 5px;
+    background-color: black;
+}
+
+.addressesLine {
+    width: 100%;
+    height: 5px;
+    background-color: black;
+}
+
+#bouldering {
+    font-family: Roboto, sans-serif;
+    font-size: 64px;
+    text-align: center;
+}
+
+.dots {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 150px;
+}
+
+.dot {
+    background-color: black;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.gallery {
+    display: flex;
+    align-items: flex-start;
+}
+
+.firstImage {
+    width: 200px;
+    height: 150px;
+    margin-left: 20px;
+}
+
+
+.secondImage {
+    width: 225px;
+    height: 150px;
+    margin-left: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+
+.thirdImage {
+    width: 100px;
+    height: 150px;
+    margin-left: 20px;
+}
+
+#gymInfo {
+    font-family: Roboto, sans-serif;
+    font-size: 24px;
+    border: 1px solid black;
+    border-radius: 30px;
+    padding: 15px 10px 10px 15px;
+    margin: 70px auto 0;
+    width: 870px; 
+}
+
+.feedbackContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: black;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+.feedbackContainer input {
+    font-family: Roboto, sans-serif;
+    font-size: 24px;
+    height: 30px;   
+}

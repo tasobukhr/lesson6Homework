@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+body {
+    background-color: #FDC1b4;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Story Script", sans-serif;
+    color: #053229;
+}
+
+.photosContainer {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.photosContainer img {
+    width: 300px;
+    height: 220px;
+    margin: 10px;
+    object-fit: cover;
+}
+
+.photosContainer img:hover {
+    width: 320px;
+    height: 240px;
+    margin: 0;
+}
+
+p {
+    max-width: 800px;
+    margin: 30px auto;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+table, th, td {
+    border: 1px solid #FFEDD1;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+    margin: 30px auto;
+    border-bottom: 4px solid #355E58;
+}
+
+th {
+    text-align: center;
+    padding: 10px;
+    background-color: #72B0AB;
+    color: black;
+}
+
+td {
+    text-align: left;
+    padding: 10px;
+    background-color: #BCDDDC;
+}
+
+tr:hover td {
+    background-color: #053229;
+    color: #FFEDD1;
+    font-weight: bold;
+}
+
+.reviewContainer {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    border: 2px solid #355E58;
+    border-radius: 8px;
+}
+
+input:hover {
+    border-color: #CFB97E;
+}
+
+input:focus {
+    border-color: #053229;
+    background-color: #FFEDD1;
+    outline: none;
+}
+
+button {
+    padding: 10px 25px;
+    background-color: #355E58;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #053229;
+}
+
+button:active {
+    background-color: #72B0AB;
+}
